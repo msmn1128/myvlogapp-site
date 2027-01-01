@@ -10,5 +10,3 @@ p{margin:0 0 16px;overflow-wrap:anywhere}
 .lead{margin:8px 0 0;padding-bottom:24px;border-bottom:1px solid var(--line);color:var(--muted)}
 .nav{margin:48px 0 0;padding-top:16px;border-top:1px solid var(--line)}
 a{color:var(--link);text-underline-offset:4px}
-.button{display:inline-block;padding:10px 24px;border:1px solid var(--link);border-radius:6px;text-decoration:none}
-[hidden]{display:none}
